@@ -1,0 +1,30 @@
+name: foodcheck_ai
+description: "FoodCheck AI — тағам құрамын үйренуге арналған оқу қосымшасы"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Kazakh for built-in Material texts (back button tooltip, dialogs).
+  flutter_localizations:
+    sdk: flutter
+  # Pure-Dart JPEG/PNG decoding, EXIF orientation, crop and resize for the scanner.
+  image: ^4.13.1
+  # Camera and gallery pickers (system UI, no custom camera screen).
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/images/
+    - assets/model/

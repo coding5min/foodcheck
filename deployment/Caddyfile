@@ -1,0 +1,23 @@
+# One site: /api/v1/* → Go backend, everything else → Next.js.
+#
+# SITE_ADDRESS:
+#   production (VPS):  your domain, e.g. foodcheck.example.kz → automatic HTTPS (Let's Encrypt)
+#   local compose:     :80 → plain HTTP on localhost
+{$SITE_ADDRESS::80} {
+	encode zstd gzip
+
+	handle /api/v1/* {
+		reverse_proxy backend:8080
+	}
+
+	handle {
+		reverse_proxy frontend:3000
+	}
+
+	header -Server
+
+	log {
+		output stdout
+		format console
+	}
+}

@@ -1,0 +1,54 @@
+{
+  "model": "assets/model (prototype)",
+  "runtime": "tfjs-node 4.22.0",
+  "expected": [
+    {
+      "file": "apple.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Wanfrieder_Weihnachtsmarkt_2016_IMG_3067_edit.jpg",
+      "probabilities": {
+        "chips": 0.0029670684598386288,
+        "chocolate": 0.00014720110630150884,
+        "soda": 0.00008227818761952221,
+        "apple": 0.974105179309845,
+        "banana": 0.022687317803502083,
+        "yogurt": 0.000011025888852600474
+      }
+    },
+    {
+      "file": "banana.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Black-banana.JPG",
+      "probabilities": {
+        "chips": 0.2959703207015991,
+        "chocolate": 0.6898702383041382,
+        "soda": 0.00025542924413457513,
+        "apple": 0.000023073160264175385,
+        "banana": 0.000029565080694737844,
+        "yogurt": 0.013851345516741276
+      }
+    },
+    {
+      "file": "chocolate.png",
+      "source": "https://commons.wikimedia.org/wiki/File:2Tablettes_Grand_crus.png",
+      "probabilities": {
+        "chips": 0.00001477266960137058,
+        "chocolate": 0.9993492960929871,
+        "soda": 7.402695132441295e-7,
+        "apple": 0.00008277164306491613,
+        "banana": 0.00017042436229530722,
+        "yogurt": 0.00038190270424820483
+      }
+    },
+    {
+      "file": "soda.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Plus_Ginger_(Japan)_(32662693782).jpg",
+      "probabilities": {
+        "chips": 7.26975457610024e-8,
+        "chocolate": 1.906074764690402e-8,
+        "soda": 0.9999963045120239,
+        "apple": 2.0038381620679502e-8,
+        "banana": 2.3547659822042988e-8,
+        "yogurt": 0.0000035587456750363344
+      }
+    }
+  ]
+}

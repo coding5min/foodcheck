@@ -1,0 +1,19 @@
+{
+  "name": "foodcheck-ml-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Builds a Teachable-Machine-format prototype model from openly licensed Wikimedia Commons photos.",
+  "scripts": {
+    "collect": "node collect.mjs",
+    "train": "node train.mjs",
+    "evaluate": "node evaluate.mjs",
+    "credits": "node credits.mjs"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs-node": "4.22.0"
+  },
+  "allowScripts": {
+    "@tensorflow/tfjs-node@4.22.0": true
+  }
+}

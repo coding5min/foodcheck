@@ -1,0 +1,337 @@
+{
+ "products": [
+  {
+   "slug": "lays-chips-nature",
+   "category": {
+    "slug": "chips",
+    "name": {
+     "kk": "Чипсы",
+     "ru": "Чипсы"
+    },
+    "icon": "🍟"
+   },
+   "name": {
+    "kk": "Lay's «Chips nature» картоп чипсысы, тұзды (135 г)",
+    "ru": "Картофельные чипсы Lay's «Chips nature», с солью (135 г)"
+   },
+   "brand": "Lay's (PepsiCo)",
+   "basis": {
+    "amount": 100,
+    "unit": "g"
+   },
+   "nutrients": {
+    "sugar": {
+     "value": 0.5,
+     "unit": "g",
+     "method": "source"
+    },
+    "salt": {
+     "value": 0.65,
+     "unit": "g",
+     "method": "source"
+    },
+    "fat": {
+     "value": 29,
+     "unit": "g",
+     "method": "source"
+    },
+    "energy": {
+     "value": 513,
+     "unit": "kcal",
+     "method": "source"
+    }
+   },
+   "source": {
+    "kind": "label",
+    "name": "Open Food Facts",
+    "record": "Open Food Facts, штрихкод 3168930171737 — Lay's «Chips nature», 135 g (Франция нарығы)",
+    "url": "https://world.openfoodfacts.org/product/3168930171737",
+    "labelImageUrl": "https://images.openfoodfacts.org/images/products/316/893/017/1737/nutrition_fr.45.400.jpg",
+    "note": {
+     "kk": "Мәндер қаптамадағы тағамдық құндылық кестесінен алынған (100 г-ге). Кестенің фотосы Open Food Facts жазбасында бар. Тұз этикеткада тікелей көрсетілген.",
+     "ru": "Значения взяты из таблицы пищевой ценности на упаковке (на 100 г). Фото таблицы есть в записи Open Food Facts. Соль указана на этикетке напрямую."
+    },
+    "retrievedAt": "2026-12-08"
+   }
+  },
+  {
+   "slug": "milka-alpine-milk",
+   "category": {
+    "slug": "chocolate",
+    "name": {
+     "kk": "Шоколад",
+     "ru": "Шоколад"
+    },
+    "icon": "🍫"
+   },
+   "name": {
+    "kk": "Milka сүтті шоколады, альпі сүтімен (100 г)",
+    "ru": "Молочный шоколад Milka из альпийского молока (100 г)"
+   },
+   "brand": "Milka (Mondelēz)",
+   "basis": {
+    "amount": 100,
+    "unit": "g"
+   },
+   "nutrients": {
+    "sugar": {
+     "value": 55,
+     "unit": "g",
+     "method": "source"
+    },
+    "salt": {
+     "value": 0.28,
+     "unit": "g",
+     "method": "source"
+    },
+    "fat": {
+     "value": 31,
+     "unit": "g",
+     "method": "source"
+    },
+    "energy": {
+     "value": 539,
+     "unit": "kcal",
+     "method": "source"
+    }
+   },
+   "source": {
+    "kind": "label",
+    "name": "Open Food Facts",
+    "record": "Open Food Facts, штрихкод 3045140105502 — Milka «Chocolat au lait du pays alpin», 100 g",
+    "url": "https://world.openfoodfacts.org/product/3045140105502",
+    "labelImageUrl": "https://images.openfoodfacts.org/images/products/304/514/010/5502/nutrition_fr.593.400.jpg",
+    "note": {
+     "kk": "Мәндер қаптамадағы тағамдық құндылық кестесінен алынған (100 г-ге). Кестенің фотосы Open Food Facts жазбасында бар. Тұз этикеткада тікелей көрсетілген.",
+     "ru": "Значения взяты из таблицы пищевой ценности на упаковке (на 100 г). Фото таблицы есть в записи Open Food Facts. Соль указана на этикетке напрямую."
+    },
+    "retrievedAt": "2026-12-08"
+   }
+  },
+  {
+   "slug": "cola-regular-usda",
+   "category": {
+    "slug": "soda",
+    "name": {
+     "kk": "Газдалған сусын",
+     "ru": "Газированный напиток"
+    },
+    "icon": "🥤"
+   },
+   "name": {
+    "kk": "Тәтті газдалған кола сусыны (USDA FDC 174852)",
+    "ru": "Сладкий газированный напиток кола (USDA FDC 174852)"
+   },
+   "brand": null,
+   "basis": {
+    "amount": 100,
+    "unit": "g"
+   },
+   "nutrients": {
+    "sugar": {
+     "value": 9.94,
+     "unit": "g",
+     "method": "source"
+    },
+    "salt": {
+     "value": 0.0075,
+     "unit": "g",
+     "method": "sodium_x2.5",
+     "sodiumMg": 3
+    },
+    "fat": {
+     "value": 0.25,
+     "unit": "g",
+     "method": "source"
+    },
+    "energy": {
+     "value": 42,
+     "unit": "kcal",
+     "method": "source"
+    }
+   },
+   "source": {
+    "kind": "database",
+    "name": "USDA FoodData Central (SR Legacy)",
+    "record": "FDC ID 174852 — «Beverages, carbonated, cola, regular»",
+    "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients",
+    "labelImageUrl": null,
+    "note": {
+     "kk": "Мәндер USDA дерекқорынан алынған және 100 г сусынға берілген. Бұл нақты бренд емес, кәдімгі тәтті коланың орташа үлгісі. USDA тұзды емес, натрийді береді: тұз = натрий × 2,5.",
+     "ru": "Значения взяты из базы USDA и даны на 100 г напитка. Это не конкретный бренд, а усреднённый образец обычной сладкой колы. USDA даёт натрий, а не соль: соль = натрий × 2,5."
+    },
+    "retrievedAt": "2026-12-08"
+   }
+  },
+  {
+   "slug": "apple-raw-usda",
+   "category": {
+    "slug": "apple",
+    "name": {
+     "kk": "Алма",
+     "ru": "Яблоко"
+    },
+    "icon": "🍎"
+   },
+   "name": {
+    "kk": "Алма, шикі, қабығымен (USDA FDC 171688)",
+    "ru": "Яблоко, сырое, с кожурой (USDA FDC 171688)"
+   },
+   "brand": null,
+   "basis": {
+    "amount": 100,
+    "unit": "g"
+   },
+   "nutrients": {
+    "sugar": {
+     "value": 10.39,
+     "unit": "g",
+     "method": "source"
+    },
+    "salt": {
+     "value": 0.0025,
+     "unit": "g",
+     "method": "sodium_x2.5",
+     "sodiumMg": 1
+    },
+    "fat": {
+     "value": 0.17,
+     "unit": "g",
+     "method": "source"
+    },
+    "energy": {
+     "value": 52,
+     "unit": "kcal",
+     "method": "source"
+    }
+   },
+   "source": {
+    "kind": "database",
+    "name": "USDA FoodData Central (SR Legacy)",
+    "record": "FDC ID 171688 — «Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)»",
+    "url": "https://fdc.nal.usda.gov/food-details/171688/nutrients",
+    "labelImageUrl": null,
+    "note": {
+     "kk": "Ашық дерекқор жазбасы, мәндер 100 г-ге. Дерекқорда тұз емес, натрий берілген (1 мг); тұз есептелген.",
+     "ru": "Запись открытой базы, значения на 100 г. В базе указан натрий (1 мг), а не соль; соль рассчитана."
+    },
+    "retrievedAt": "2026-12-08"
+   }
+  },
+  {
+   "slug": "banana-raw-usda",
+   "category": {
+    "slug": "banana",
+    "name": {
+     "kk": "Банан",
+     "ru": "Банан"
+    },
+    "icon": "🍌"
+   },
+   "name": {
+    "kk": "Банан, шикі (USDA FDC 173944)",
+    "ru": "Банан, сырой (USDA FDC 173944)"
+   },
+   "brand": null,
+   "basis": {
+    "amount": 100,
+    "unit": "g"
+   },
+   "nutrients": {
+    "sugar": {
+     "value": 12.23,
+     "unit": "g",
+     "method": "source"
+    },
+    "salt": {
+     "value": 0.0025,
+     "unit": "g",
+     "method": "sodium_x2.5",
+     "sodiumMg": 1
+    },
+    "fat": {
+     "value": 0.33,
+     "unit": "g",
+     "method": "source"
+    },
+    "energy": {
+     "value": 89,
+     "unit": "kcal",
+     "method": "source"
+    }
+   },
+   "source": {
+    "kind": "database",
+    "name": "USDA FoodData Central (SR Legacy)",
+    "record": "FDC ID 173944 — «Bananas, raw»",
+    "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
+    "labelImageUrl": null,
+    "note": {
+     "kk": "Ашық дерекқор жазбасы, мәндер 100 г-ге. Дерекқорда тұз емес, натрий берілген (1 мг); тұз есептелген.",
+     "ru": "Запись открытой базы, значения на 100 г. В базе указан натрий (1 мг), а не соль; соль рассчитана."
+    },
+    "retrievedAt": "2026-12-08"
+   }
+  },
+  {
+   "slug": "yogurt-plain-whole-milk-usda",
+   "category": {
+    "slug": "yogurt",
+    "name": {
+     "kk": "Йогурт",
+     "ru": "Йогурт"
+    },
+    "icon": "🥛"
+   },
+   "name": {
+    "kk": "Табиғи йогурт, қоспасыз, толық майлы сүттен (USDA FDC 171284)",
+    "ru": "Йогурт натуральный, без добавок, из цельного молока (USDA FDC 171284)"
+   },
+   "brand": null,
+   "basis": {
+    "amount": 100,
+    "unit": "g"
+   },
+   "nutrients": {
+    "sugar": {
+     "value": 4.66,
+     "unit": "g",
+     "method": "source"
+    },
+    "salt": {
+     "value": 0.115,
+     "unit": "g",
+     "method": "sodium_x2.5",
+     "sodiumMg": 46
+    },
+    "fat": {
+     "value": 3.25,
+     "unit": "g",
+     "method": "source"
+    },
+    "energy": {
+     "value": 61,
+     "unit": "kcal",
+     "method": "source"
+    }
+   },
+   "source": {
+    "kind": "database",
+    "name": "USDA FoodData Central (SR Legacy)",
+    "record": "FDC ID 171284 — «Yogurt, plain, whole milk»",
+    "url": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+    "labelImageUrl": null,
+    "note": {
+     "kk": "Ашық дерекқор жазбасы, мәндер 100 г-ге. Дерекқорда тұз емес, натрий берілген (46 мг); тұз есептелген.",
+     "ru": "Запись открытой базы, значения на 100 г. В базе указан натрий (46 мг), а не соль; соль рассчитана."
+    },
+    "retrievedAt": "2026-12-08"
+   }
+  }
+ ],
+ "_meta": {
+  "contract": "GET /api/v1/products (backend/internal/catalog/model.go)",
+  "note": "Offline snapshot of the FoodCheck API. Difference from the web catalog: the soda sample is USDA FDC 174852 per 100 g instead of the Coca-Cola label per 100 ml.",
+  "generated": "2026-12-08"
+ }
+}

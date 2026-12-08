@@ -1,0 +1,58 @@
+# Local run:  docker compose up --build   →  http://localhost:8080
+# Same topology as production: Caddy → (Go API | Next.js), PostgreSQL only inside the network.
+name: foodcheck
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-foodcheck}
+      POSTGRES_USER: ${POSTGRES_USER:-foodcheck}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-foodcheck-local}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-foodcheck}:${POSTGRES_PASSWORD:-foodcheck-local}@db:5432/${POSTGRES_DB:-foodcheck}?sslmode=disable
+      PORT: "8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    environment:
+      API_INTERNAL_URL: http://backend:8080
+      SCANNER_MODEL_URL: ${SCANNER_MODEL_URL:-/models/prototype/}
+      SCANNER_CONFIDENCE_THRESHOLD: ${SCANNER_CONFIDENCE_THRESHOLD:-0.7}
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ":80"
+    ports:
+      - "${LOCAL_PORT:-8080}:80"
+    volumes:
+      - ./deployment/Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+      frontend:
+        condition: service_healthy
+
+volumes:
+  pgdata:

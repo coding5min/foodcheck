@@ -1,0 +1,35 @@
+{
+  "fdcId": 171688,
+  "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+  "dataType": "SR Legacy",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-08",
+  "api": "https://api.nal.usda.gov/fdc/v1/food/171688",
+  "nutrients": [
+    {
+      "name": "Energy",
+      "amount": 52.0,
+      "unit": "kcal"
+    },
+    {
+      "name": "Energy",
+      "amount": 218.0,
+      "unit": "kJ"
+    },
+    {
+      "name": "Total lipid (fat)",
+      "amount": 0.17,
+      "unit": "g"
+    },
+    {
+      "name": "Total Sugars",
+      "amount": 10.39,
+      "unit": "g"
+    },
+    {
+      "name": "Sodium, Na",
+      "amount": 1.0,
+      "unit": "mg"
+    }
+  ]
+}

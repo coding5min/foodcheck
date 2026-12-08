@@ -1,0 +1,12 @@
+{
+  "name": "foodcheck-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser smoke test of the running stack (docker compose up). Uses the locally installed Google Chrome.",
+  "scripts": {
+    "test": "node smoke.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.2"
+  }
+}

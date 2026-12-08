@@ -1,0 +1,20 @@
+{
+  "code": "3168930171737",
+  "url": "https://world.openfoodfacts.org/product/3168930171737",
+  "api": "https://world.openfoodfacts.org/api/v2/product/3168930171737.json",
+  "retrieved": "2026-12-08",
+  "last_modified_t": 1784276997,
+  "product_name": "Chips nature",
+  "brands": "Lay's",
+  "quantity": "135 g",
+  "nutrition_data_per": "100g",
+  "image_nutrition_url": "https://images.openfoodfacts.org/images/products/316/893/017/1737/nutrition_fr.45.400.jpg",
+  "nutriments": {
+    "energy-kcal_100g": 513,
+    "sugars_100g": 0.5,
+    "fat_100g": 29,
+    "salt_100g": 0.65,
+    "sodium_100g": 0.26,
+    "sodium_modifier": "~"
+  }
+}

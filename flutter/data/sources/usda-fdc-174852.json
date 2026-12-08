@@ -1,0 +1,81 @@
+{
+  "fdcId": 174852,
+  "description": "Beverages, carbonated, cola, regular",
+  "dataType": "SR Legacy",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-08",
+  "api": "https://api.nal.usda.gov/fdc/v1/food/174852",
+  "basis": "100 g",
+  "nutrients": [
+    {
+      "name": "Water",
+      "amount": 89.36,
+      "unit": "g"
+    },
+    {
+      "name": "Energy",
+      "amount": 42.0,
+      "unit": "kcal"
+    },
+    {
+      "name": "Energy",
+      "amount": 176.0,
+      "unit": "kJ"
+    },
+    {
+      "name": "Protein",
+      "amount": 0.0,
+      "unit": "g"
+    },
+    {
+      "name": "Total lipid (fat)",
+      "amount": 0.25,
+      "unit": "g"
+    },
+    {
+      "name": "Carbohydrate, by difference",
+      "amount": 10.36,
+      "unit": "g"
+    },
+    {
+      "name": "Total Sugars",
+      "amount": 9.94,
+      "unit": "g"
+    },
+    {
+      "name": "Sodium, Na",
+      "amount": 3.0,
+      "unit": "mg"
+    }
+  ],
+  "portions": [
+    {
+      "description": "1.0 drink, small (16 fl oz)",
+      "gramWeight": 492.0
+    },
+    {
+      "description": "1.0 drink, extra large (44 fl oz)",
+      "gramWeight": 1353.0
+    },
+    {
+      "description": "1.0 fl oz",
+      "gramWeight": 30.7
+    },
+    {
+      "description": "1.0 can or bottle (12 fl oz)",
+      "gramWeight": 370.0
+    },
+    {
+      "description": "1.0 drink, large (32 fl oz)",
+      "gramWeight": 984.0
+    },
+    {
+      "description": "1.0 drink, medium (22 fl oz)",
+      "gramWeight": 676.0
+    },
+    {
+      "description": "1.0 can or bottle (16 fl oz)",
+      "gramWeight": 492.0
+    }
+  ]
+}

@@ -1,0 +1,1488 @@
+{
+  "evaluatedAt": "2026-12-08T15:46:04.913Z",
+  "model": "frontend/public/models/prototype",
+  "threshold": 0.7,
+  "trainImages": 463,
+  "testImages": 137,
+  "accuracy": 0.6715328467153284,
+  "confidentShare": 0.8686131386861314,
+  "confidentAccuracy": 0.7563025210084033,
+  "perClass": [
+    {
+      "label": "chips",
+      "total": 22,
+      "correct": 16,
+      "recall": 0.7272727272727273,
+      "precision": 0.5161290322580645,
+      "confidentShown": 19,
+      "confidentCorrect": 15
+    },
+    {
+      "label": "chocolate",
+      "total": 27,
+      "correct": 20,
+      "recall": 0.7407407407407407,
+      "precision": 0.6896551724137931,
+      "confidentShown": 25,
+      "confidentCorrect": 20
+    },
+    {
+      "label": "soda",
+      "total": 22,
+      "correct": 14,
+      "recall": 0.6363636363636364,
+      "precision": 0.6363636363636364,
+      "confidentShown": 15,
+      "confidentCorrect": 14
+    },
+    {
+      "label": "apple",
+      "total": 22,
+      "correct": 18,
+      "recall": 0.8181818181818182,
+      "precision": 0.8181818181818182,
+      "confidentShown": 21,
+      "confidentCorrect": 18
+    },
+    {
+      "label": "banana",
+      "total": 22,
+      "correct": 13,
+      "recall": 0.5909090909090909,
+      "precision": 0.8666666666666667,
+      "confidentShown": 19,
+      "confidentCorrect": 13
+    },
+    {
+      "label": "yogurt",
+      "total": 22,
+      "correct": 11,
+      "recall": 0.5,
+      "precision": 0.6111111111111112,
+      "confidentShown": 20,
+      "confidentCorrect": 10
+    }
+  ],
+  "confusion": [
+    [
+      16,
+      3,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      20,
+      3,
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      14,
+      0,
+      0,
+      4
+    ],
+    [
+      3,
+      0,
+      1,
+      18,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      1,
+      4,
+      13,
+      0
+    ],
+    [
+      6,
+      2,
+      2,
+      0,
+      1,
+      11
+    ]
+  ],
+  "results": [
+    {
+      "file": "test/chips/0234e288662fa777.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HamAndCheese.jpg",
+      "title": "File:HamAndCheese.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9709856510162354,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/036aff949fda2887.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Potato_chips_stu.jpg",
+      "title": "File:Potato chips stu.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9999626874923706,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/064a5029f8466163.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lay%27s_sponsorship_of_2026_FIFA_World_Cup_in_Kaufland_in_Sanok_%E2%80%94_02.jpg",
+      "title": "File:Lay's sponsorship of 2026 FIFA World Cup in Kaufland in Sanok — 02.jpg",
+      "truth": "chips",
+      "predicted": "chocolate",
+      "confidence": 0.9348689317703247,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chips/0a14088b0b514f12.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ATE83_at_Gillies_Ave_S,_Wuhu_St_(20190118135213).jpg",
+      "title": "File:ATE83 at Gillies Ave S, Wuhu St (20190118135213).jpg",
+      "truth": "chips",
+      "predicted": "yogurt",
+      "confidence": 0.69902104139328,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/chips/0a7983ef24234383.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_%26_chips.jpg",
+      "title": "File:Chicken & chips.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9999815225601196,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/0bcbc34b729623a1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Potato_3.jpg",
+      "title": "File:Potato 3.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9981465339660645,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/16b3283d27e24ed3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Crunchy_foods_3.jpg",
+      "title": "File:Crunchy foods 3.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9685810208320618,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/16e0c48626020bcd.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kartoffelchip_03052026.jpg",
+      "title": "File:Kartoffelchip 03052026.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9939430356025696,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/17dde60724e9f574.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Svenska_LantChips_2.jpg",
+      "title": "File:Svenska LantChips 2.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9999943971633911,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/2470ff16bfced930.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%BF%D1%81%D1%8B_%D0%BB%D0%B5%D0%B9%D1%81_%D1%81_%D0%B1%D0%B5%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC.jpg",
+      "title": "File:Чипсы лейс с беконом.jpg",
+      "truth": "chips",
+      "predicted": "soda",
+      "confidence": 0.9727306365966797,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chips/276efbc8466ce109.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aalu_Chips.jpg",
+      "title": "File:Aalu Chips.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.999968409538269,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/278973ae105fc3d6.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B8_%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D0%B0_%22%D0%9F%D1%8F%D1%82%D1%91%D1%80%D0%BE%D1%87%D0%BA%D0%B0%22.jpg",
+      "title": "File:Вид внутри магазина \"Пятёрочка\".jpg",
+      "truth": "chips",
+      "predicted": "chocolate",
+      "confidence": 0.9089381098747253,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chips/2629231b51d8de9c.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2023_-_Women_in_Tech_HMZ_5068_(53331582698).jpg",
+      "title": "File:2023 - Women in Tech HMZ 5068 (53331582698).jpg",
+      "truth": "chips",
+      "predicted": "chocolate",
+      "confidence": 0.9833282232284546,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chips/298aeb65706cc386.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pringles_on_a_white_plate..._(3350279014).jpg",
+      "title": "File:Pringles on a white plate... (3350279014).jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.638657808303833,
+      "correct": true,
+      "confident": false
+    },
+    {
+      "file": "test/chips/2b0673d235fd36fe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Homemade_Potato_Chips_(11115638044).jpg",
+      "title": "File:Homemade Potato Chips (11115638044).jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9999562501907349,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/33e9d7f5ccfb9f6e.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tostitos_Artisan_Recipes_Roasted_Garlic_%26_Black_Bean_Chip_(5233301556).jpg",
+      "title": "File:Tostitos Artisan Recipes Roasted Garlic & Black Bean Chip (5233301556).jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9994766116142273,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/325d419aa4f6974b.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Bag_of_potato_chips_Steven_Universe.png",
+      "title": "File:Bag of potato chips Steven Universe.png",
+      "truth": "chips",
+      "predicted": "yogurt",
+      "confidence": 0.6474408507347107,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/chips/365ff36396ed80ce.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Saratoga_chips.jpg",
+      "title": "File:Saratoga chips.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9999884366989136,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/3854dd73c6b77464.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:McCoy%27s_Crisps.jpg",
+      "title": "File:McCoy's Crisps.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.994948148727417,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/3b5a0bf8515e9919.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wasabeef_of_Yamayoshi_Seika.jpg",
+      "title": "File:Wasabeef of Yamayoshi Seika.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9086685180664062,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/3d0d70f294b88d18.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:073_Potato_chips,_Sanok.JPG",
+      "title": "File:073 Potato chips, Sanok.JPG",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.9999786615371704,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chips/46a1cbce29365058.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Pringles_Salt_%26_Vinegar_chips.jpg",
+      "title": "File:The Pringles Salt & Vinegar chips.jpg",
+      "truth": "chips",
+      "predicted": "chips",
+      "confidence": 0.999954342842102,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/04c33c53b0dadbbc.png",
+      "page": "https://commons.wikimedia.org/wiki/File:2Tablettes_Grand_crus.png",
+      "title": "File:2Tablettes Grand crus.png",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9992917776107788,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/0891ade3001cd7e9.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coconut_Log_Gluten-Free_Chocolate_Bars_on_the_North_Counter_Display_at_D%27lish_Fish_of_Port_Melbourne.jpg",
+      "title": "File:Coconut Log Gluten-Free Chocolate Bars on the North Counter Display at D'lish Fish of Port Melbourne.jpg",
+      "truth": "chocolate",
+      "predicted": "chips",
+      "confidence": 0.6846660375595093,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/chocolate/07a3ff5663763302.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zutaten_f%C3%BCr_Milchschokolade.jpg",
+      "title": "File:Zutaten für Milchschokolade.jpg",
+      "truth": "chocolate",
+      "predicted": "yogurt",
+      "confidence": 0.9914013743400574,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/0d4dddb85c93d77a.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kandi_lje%C5%A1njak_(8722627857).jpg",
+      "title": "File:Kandi lješnjak (8722627857).jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9988207221031189,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/09fdb6bc5fe9d4ae.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nesquik_chocolate_bar.jpg",
+      "title": "File:Nesquik chocolate bar.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999996423721313,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/0e3445f50d647ae2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:M%26M%27s_Crunchy_Caramel_bar_1.jpg",
+      "title": "File:M&M's Crunchy Caramel bar 1.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 1,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/190e36b2297a0654.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:One_divine_chocolate_bar_(5705953082).jpg",
+      "title": "File:One divine chocolate bar (5705953082).jpg",
+      "truth": "chocolate",
+      "predicted": "soda",
+      "confidence": 0.9985478520393372,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/19b6446cae7281bc.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Earth_to_Table_DInner_with_Gunnar_Karl_G%C3%ADslason_(15015624954).jpg",
+      "title": "File:Earth to Table DInner with Gunnar Karl Gíslason (15015624954).jpg",
+      "truth": "chocolate",
+      "predicted": "chips",
+      "confidence": 0.7884259223937988,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/1d77e57c5d0b2d47.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Milchschokolade_L%C3%A4derach.jpg",
+      "title": "File:Milchschokolade Läderach.jpg",
+      "truth": "chocolate",
+      "predicted": "soda",
+      "confidence": 0.6615607738494873,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/chocolate/1f66ce922e27e510.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mozart_Pralin%C3%A9_Riegel_split_(17663817600).jpg",
+      "title": "File:Mozart Praliné Riegel split (17663817600).jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999021291732788,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/233b4574271f8c8f.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Various_Chocolates.jpg",
+      "title": "File:Various Chocolates.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.7441303133964539,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/2b0a8673146f9abc.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wedel_gorzka_wisniowa_2.jpg",
+      "title": "File:Wedel gorzka wisniowa 2.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.894171953201294,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/28cd748ef251f387.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gouden_reep.jpg",
+      "title": "File:Gouden reep.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999845027923584,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/293198a69f559848.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Two_bars_of_chocolate,_British,_1944-1945.JPG",
+      "title": "File:Two bars of chocolate, British, 1944-1945.JPG",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999998807907104,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/33d782e364bd00a5.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Various_Chocolates_2.jpg",
+      "title": "File:Various Chocolates 2.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999463558197021,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/3556e1b8ae539de1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chocolate_mang%C3%A9.jpg",
+      "title": "File:Chocolate mangé.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999921321868896,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/367077d569ac5c34.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Chokolade_(1).jpg",
+      "title": "File:Flickr - cyclonebill - Chokolade (1).jpg",
+      "truth": "chocolate",
+      "predicted": "banana",
+      "confidence": 0.974998950958252,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/3a393aa4c1066b90.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Callebaut_chocolate_bar.jpg",
+      "title": "File:Callebaut chocolate bar.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.777064859867096,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/3b2a241ce1266b59.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:TCHOBeta.jpg",
+      "title": "File:TCHOBeta.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999839067459106,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/41342ed877fed1e7.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chocolade.JPG",
+      "title": "File:Chocolade.JPG",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9999949932098389,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/3f3f407a06b3b49c.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Xocolata_a_la_pedra.jpg",
+      "title": "File:Xocolata a la pedra.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9983104467391968,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/4038163d4ac91079.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Galler_Mandarine_Napol%C3%A9on_Lait_split_(22567613826).jpg",
+      "title": "File:Galler Mandarine Napoléon Lait split (22567613826).jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.999997615814209,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/44d5f11143db910d.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_food_Tayas_Magic_brand_milk_chocolate_bar_April_2021_SS2_05.jpg",
+      "title": "File:HK food Tayas Magic brand milk chocolate bar April 2021 SS2 05.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.8050476908683777,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/46589b5997fe3c94.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Galler_chocolade.JPG",
+      "title": "File:Galler chocolade.JPG",
+      "truth": "chocolate",
+      "predicted": "soda",
+      "confidence": 0.7059869170188904,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/474d9c6088fd1b92.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bislacta.jpg",
+      "title": "File:Bislacta.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.999750554561615,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/4a510e16979d34a3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%87okofest_karamelli_split_(25184140539).jpg",
+      "title": "File:Çokofest karamelli split (25184140539).jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 1,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/chocolate/4a66fca73db776ae.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Frey_Branche.jpg",
+      "title": "File:Frey Branche.jpg",
+      "truth": "chocolate",
+      "predicted": "chocolate",
+      "confidence": 0.9998847246170044,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/01787955650a4dba.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Plus_Ginger_(Japan)_(32662693782).jpg",
+      "title": "File:Coca-Cola Plus Ginger (Japan) (32662693782).jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.999996542930603,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/01a0a43984aa77d0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Milano_Cortina_2026_3.jpg",
+      "title": "File:Coca Cola Milano Cortina 2026 3.jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9999481439590454,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/031108160d0bb40d.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9_Taipa_%E9%87%91%E5%85%89%E5%A4%A7%E9%81%93_Cotai_%E5%90%9B%E6%82%85%E9%85%92%E5%BA%97_Grand_Hyatt_Hotel_Mezza9_Nine_Restaurant_%E8%87%AA%E5%8A%A9%E9%A4%90_buffet_%E6%B5%B7%E9%AE%AE_seafood_%E6%99%9A%E9%A4%90_dinner_Nov_2019_SS2_24.jpg",
+      "title": "File:MC 澳門 Macau 路氹 Taipa 金光大道 Cotai 君悅酒店 Grand Hyatt Hotel Mezza9 Nine Restaurant 自助餐 buffet 海鮮 seafood 晚餐 dinner Nov 2019 SS2 24.jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9999736547470093,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/036a7593134ae18d.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cclemonc.png",
+      "title": "File:Cclemonc.png",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9662978053092957,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/06564894e29bcc4b.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coca-cola-clear.jpg",
+      "title": "File:Coca-cola-clear.jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9999209642410278,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/07b1ddb9b86fadbe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_Sunday_night_West_Kln_Promenade_%E7%B6%AD%E4%BB%96_Vita_Soft_Drink_Vending_Machine_Lemon_Tea_02.JPG",
+      "title": "File:HK Sunday night West Kln Promenade 維他 Vita Soft Drink Vending Machine Lemon Tea 02.JPG",
+      "truth": "soda",
+      "predicted": "yogurt",
+      "confidence": 0.6965471506118774,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/soda/090f904ccb01d535.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tamarind-sodavand.jpg",
+      "title": "File:Flickr - cyclonebill - Tamarind-sodavand.jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9972223043441772,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/090ec4477bcc25e5.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pegasus_meal_(LRM_20191210_120559).jpg",
+      "title": "File:Pegasus meal (LRM 20191210 120559).jpg",
+      "truth": "soda",
+      "predicted": "chocolate",
+      "confidence": 0.5156742334365845,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/soda/0a28b13c2b97b722.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Can_of_Regal%27s_Cola_Flavor_in_a_Front_View.jpg",
+      "title": "File:Can of Regal's Cola Flavor in a Front View.jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 1,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/0b41ee7a06682540.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Zero_bottle.JPG",
+      "title": "File:Coca-Cola Zero bottle.JPG",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.992591142654419,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/0b6f7fb8e7aa935f.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Whisky_and_Coke.JPG",
+      "title": "File:Whisky and Coke.JPG",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9999905824661255,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/0f0d67b23a3d8679.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kickapoo_Joy_Juice_3.jpg",
+      "title": "File:Kickapoo Joy Juice 3.jpg",
+      "truth": "soda",
+      "predicted": "chips",
+      "confidence": 0.6777482628822327,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/soda/0f25f7a8685ab60f.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MUDIC_Museo_Did%C3%A1ctico_e_Interactivo_de_Ciencia_(6911954306).jpg",
+      "title": "File:MUDIC Museo Didáctico e Interactivo de Ciencia (6911954306).jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9860885739326477,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/104143a14eb6d0fa.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pine_needles_candy_and_drink.jpg",
+      "title": "File:Pine needles candy and drink.jpg",
+      "truth": "soda",
+      "predicted": "chocolate",
+      "confidence": 0.3647247850894928,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/soda/10a7254c4d03b82d.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coca_cola.jpg",
+      "title": "File:Coca cola.jpg",
+      "truth": "soda",
+      "predicted": "yogurt",
+      "confidence": 0.97852623462677,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/soda/112fc9213a7fbda3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pepsi_Fridge_At_La_Cage_Aux_Sports.JPG",
+      "title": "File:Pepsi Fridge At La Cage Aux Sports.JPG",
+      "truth": "soda",
+      "predicted": "yogurt",
+      "confidence": 0.6924490928649902,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/soda/14bd3fefec2271d9.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Food_and_beverage_stand,_New_York_City,_7_November_2020.jpg",
+      "title": "File:Food and beverage stand, New York City, 7 November 2020.jpg",
+      "truth": "soda",
+      "predicted": "yogurt",
+      "confidence": 0.6829656362533569,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/soda/15cc0d69654f96f7.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Snow_Day_Trash_(31713127285).jpg",
+      "title": "File:Snow Day Trash (31713127285).jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.997426450252533,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/16d99fc0c3411468.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SAKAMOTO_(14254183642).jpg",
+      "title": "File:SAKAMOTO (14254183642).jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9999649524688721,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/16f6dc80f0a34f7e.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Can_of_Regal%27s_Cola_Flavor_in_a_Rear_View.jpg",
+      "title": "File:Can of Regal's Cola Flavor in a Rear View.jpg",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9999901056289673,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/18b520adb0703e54.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Russian_Coca-cola.JPG",
+      "title": "File:Russian Coca-cola.JPG",
+      "truth": "soda",
+      "predicted": "soda",
+      "confidence": 0.9999977350234985,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/soda/1bae09d64346fc51.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Obstteller.JPG",
+      "title": "File:Obstteller.JPG",
+      "truth": "soda",
+      "predicted": "chips",
+      "confidence": 0.6643131375312805,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/apple/0130cbd8eca32779.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wanfrieder_Weihnachtsmarkt_2016_IMG_3067_edit.jpg",
+      "title": "File:Wanfrieder Weihnachtsmarkt 2016 IMG 3067 edit.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9720931649208069,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/021fd1bd88458ef8.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apple_Orchard_England.jpg",
+      "title": "File:Apple Orchard England.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9876113533973694,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/027c4d991febbcb0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apples_(4362331143).jpg",
+      "title": "File:Apples (4362331143).jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999990463256836,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/05470b3adc27484b.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apple_(65921333).jpeg",
+      "title": "File:Apple (65921333).jpeg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9906578063964844,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/07fd477f0ffaf307.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Food-water-green-apples_(23958292789).jpg",
+      "title": "File:Food-water-green-apples (23958292789).jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999884366989136,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/08fe6f93aadd8730.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kalpa-54-Apfelbaum-2016-gje.jpg",
+      "title": "File:Kalpa-54-Apfelbaum-2016-gje.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 1,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/0a367e2c084105ba.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Healthy-nature-apple-leaf_(24326106195).jpg",
+      "title": "File:Healthy-nature-apple-leaf (24326106195).jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999955892562866,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/0b46d477cf39e382.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Festival_de_la_manzana_en_Bul%C3%A1n.jpg",
+      "title": "File:Festival de la manzana en Bulán.jpg",
+      "truth": "apple",
+      "predicted": "chips",
+      "confidence": 0.8086304068565369,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/apple/0b92a810258028be.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apples_(4363072620).jpg",
+      "title": "File:Apples (4363072620).jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999874830245972,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/0e8677adbb17d8a7.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Moniliosis_%D0%9C%D0%BE%D0%BD%D0%B8%D0%BB%D0%B8%D0%BE%D0%B7_7465.jpg",
+      "title": "File:Moniliosis Монилиоз 7465.jpg",
+      "truth": "apple",
+      "predicted": "soda",
+      "confidence": 0.596684992313385,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/apple/1162255dca889a6c.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apples_ground_2_(stereo_3d_parallel)_(3875974110).jpg",
+      "title": "File:Apples ground 2 (stereo 3d parallel) (3875974110).jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9510496854782104,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/117e27ddb93aecf6.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Schenna_055.jpg",
+      "title": "File:Schenna 055.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999998807907104,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/13ca1cba15ce9534.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_Juicy_Apples.jpg",
+      "title": "File:Red Juicy Apples.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999966621398926,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/13e7cc63bbc43ff1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Black_Apples_(4113720095).jpg",
+      "title": "File:Black Apples (4113720095).jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999891519546509,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/156f6606e49c71cb.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fully_opened_apple_blossoms_growing_near_a_wooden_fence.jpg",
+      "title": "File:Fully opened apple blossoms growing near a wooden fence.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.8818970322608948,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/1707ca8abe6e16bf.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Manzanas_cocinadas_al_horno._Gastronom%C3%ADa_de_los_pueblos_de_la_Plana_de_L%27Arc_(Castell%C3%B3n).jpg",
+      "title": "File:Manzanas cocinadas al horno. Gastronomía de los pueblos de la Plana de L'Arc (Castellón).jpg",
+      "truth": "apple",
+      "predicted": "chips",
+      "confidence": 0.9909242987632751,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/apple/183342112b9b56c1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apple_01.jpg",
+      "title": "File:Apple 01.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9754551649093628,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/18b7c65c0ebf3faa.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apples_in_the_Walled_Garden_of_Parham_House,_West_Sussex,_England_3.jpg",
+      "title": "File:Apples in the Walled Garden of Parham House, West Sussex, England 3.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999998807907104,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/1979015c43b499b0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rotten_apple_under_the_tree.jpg",
+      "title": "File:Rotten apple under the tree.jpg",
+      "truth": "apple",
+      "predicted": "chips",
+      "confidence": 0.9468962550163269,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/apple/1983ce112e1c76bb.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Winklern_10.-Oktober-Stra%C3%9Fe_69_Jonagold_Jung%C3%A4pfel_17062024_1129.jpg",
+      "title": "File:Pörtschach Winklern 10.-Oktober-Straße 69 Jonagold Jungäpfel 17062024 1129.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9998121857643127,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/1aff3349c8db87d0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3%E5%B8%82_Shenzhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_%E4%BA%BA%E4%BA%BA%E6%A8%82%E7%99%BE%E8%B2%A8%E8%B6%85%E5%B8%82_Ren_Ren_Le_Department_Store_fruit_goods_apple_n_hand_October_2019_SS2_11.jpg",
+      "title": "File:SZ 深圳市 Shenzhen 福田區 Futian 人人樂百貨超市 Ren Ren Le Department Store fruit goods apple n hand October 2019 SS2 11.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9960303902626038,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/apple/1ffe0d316a5b8eff.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apple_growing_in_the_churchyard_of_Church_of_St_Peter_and_St_Paul_Upper_Hardres_Kent_England.jpg",
+      "title": "File:Apple growing in the churchyard of Church of St Peter and St Paul Upper Hardres Kent England.jpg",
+      "truth": "apple",
+      "predicted": "apple",
+      "confidence": 0.9999914169311523,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/044dec224551bf99.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Black-banana.JPG",
+      "title": "File:Black-banana.JPG",
+      "truth": "banana",
+      "predicted": "chocolate",
+      "confidence": 0.6753763556480408,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/banana/07b68d8564826cd6.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Banana_leaf_rice_dish.jpg",
+      "title": "File:Banana leaf rice dish.jpg",
+      "truth": "banana",
+      "predicted": "soda",
+      "confidence": 0.6713539958000183,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/banana/07f873dc3470547e.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Welcome_fruit_%26_msg_card_(3120690396).jpg",
+      "title": "File:Welcome fruit & msg card (3120690396).jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9990930557250977,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/0a918ad847b42756.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Burma_Banana.jpg",
+      "title": "File:Burma Banana.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9969714879989624,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/0bafe911eef6a181.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Puente_romera.JPG",
+      "title": "File:Puente romera.JPG",
+      "truth": "banana",
+      "predicted": "apple",
+      "confidence": 0.9443097114562988,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/banana/0bc63c3894a5df0f.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:K%C3%A6rlighedskugler.jpg",
+      "title": "File:Kærlighedskugler.jpg",
+      "truth": "banana",
+      "predicted": "apple",
+      "confidence": 0.9997714161872864,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/banana/0c2ddd81ee8590ee.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Musa_sapientum_(9).jpg",
+      "title": "File:Musa sapientum (9).jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.8922145962715149,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/10639aa09b76b6df.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Preparing_fresh_fruit_for_a_smoothie_in_a_bright_kitchen_space_with_colorful_ingredients_spread_across_a_countertop.jpg",
+      "title": "File:Preparing fresh fruit for a smoothie in a bright kitchen space with colorful ingredients spread across a countertop.jpg",
+      "truth": "banana",
+      "predicted": "apple",
+      "confidence": 0.6288348436355591,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/banana/150f737fc08dce07.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Group_enjoys_a_buffet_with_various_food_items_including_bananas_and_desserts_in_a_dining_setting.jpg",
+      "title": "File:Group enjoys a buffet with various food items including bananas and desserts in a dining setting.jpg",
+      "truth": "banana",
+      "predicted": "chocolate",
+      "confidence": 0.8563851714134216,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/banana/1a978879a67e75b6.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Banano_costa_rica_(1).JPG",
+      "title": "File:Banano costa rica (1).JPG",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9994171857833862,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/1c687651d81a3b48.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MA.SS.Aourir_2018-08-11_(Awrir)_03.jpg",
+      "title": "File:MA.SS.Aourir 2018-08-11 (Awrir) 03.jpg",
+      "truth": "banana",
+      "predicted": "chips",
+      "confidence": 0.9718289375305176,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/banana/1db1fc08172a02ae.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bananiers_en_serres.jpg",
+      "title": "File:Bananiers en serres.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9740172028541565,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/23a75137ba70a5bd.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit-49741_-_bananas_apples_tangerines_close-up_-_Hans_Braxmeier.jpg",
+      "title": "File:Fruit-49741 - bananas apples tangerines close-up - Hans Braxmeier.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9119536876678467,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/284b64b49c35e732.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E1%80%80%E1%80%9E%E1%80%B2%E1%80%84%E1%80%BE%E1%80%80%E1%80%BA%E1%80%95%E1%80%BB%E1%80%B1%E1%80%AC%E1%80%96%E1%80%AE%E1%80%B8.jpg",
+      "title": "File:ကသဲငှက်ပျောဖီး.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9949251413345337,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/28adc64e07444607.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E1%80%96%E1%80%AE%E1%80%B8%E1%80%80%E1%80%BC%E1%80%99%E1%80%BA%E1%80%B8_%E1%80%84%E1%80%BE%E1%80%80%E1%80%BA%E1%80%95%E1%80%BB%E1%80%B1%E1%80%AC%E1%80%9E%E1%80%AE%E1%80%B8_%E1%80%A1%E1%80%99%E1%80%BD%E1%80%BE%E1%80%AC.jpg",
+      "title": "File:ဖီးကြမ်း ငှက်ပျောသီး အမွှာ.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9819716811180115,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/2b1e08b3944c7e4b.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Minibanana.jpg",
+      "title": "File:Minibanana.jpg",
+      "truth": "banana",
+      "predicted": "chips",
+      "confidence": 0.9849816560745239,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/banana/2cacfc0d4322af24.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_bananas_in_the_gym.jpg",
+      "title": "File:Closeup of bananas in the gym.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9999897480010986,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/2ceeed228e7d061e.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cacho_de_banana.jpg",
+      "title": "File:Cacho de banana.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9999994039535522,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/2e0bbfbad566d835.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vanuata_taro_banane.JPG",
+      "title": "File:Vanuata taro banane.JPG",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9995156526565552,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/2dabd94654431c64.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Big_bananas.png",
+      "title": "File:Big bananas.png",
+      "truth": "banana",
+      "predicted": "apple",
+      "confidence": 0.9536048173904419,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/banana/2e558153c99c1a34.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Woods_124.JPG",
+      "title": "File:Woods 124.JPG",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9991382360458374,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/banana/2f373ef5bdf61956.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SetiawanAP-Profile.jpg",
+      "title": "File:SetiawanAP-Profile.jpg",
+      "truth": "banana",
+      "predicted": "banana",
+      "confidence": 0.9183028936386108,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/09e1bf2a6a5578ce.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Making_Yogurt_(407042703).jpg",
+      "title": "File:Making Yogurt (407042703).jpg",
+      "truth": "yogurt",
+      "predicted": "chips",
+      "confidence": 0.8494927883148193,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/0aedaa837be3e629.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Layali_Laban_(yaourt_libanais).jpg",
+      "title": "File:Layali Laban (yaourt libanais).jpg",
+      "truth": "yogurt",
+      "predicted": "banana",
+      "confidence": 0.7431063055992126,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/0ac9906852186987.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shelves_of_an_IGA_store.jpg",
+      "title": "File:Shelves of an IGA store.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.6821185350418091,
+      "correct": true,
+      "confident": false
+    },
+    {
+      "file": "test/yogurt/127f3ececc7b008e.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nordfrankreich11-11-016_Thalys.jpg",
+      "title": "File:Nordfrankreich11-11-016 Thalys.jpg",
+      "truth": "yogurt",
+      "predicted": "chips",
+      "confidence": 0.9990649819374084,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/1d627c3c3f0ee1c0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Carbonated_Yogurt.jpg",
+      "title": "File:Carbonated Yogurt.jpg",
+      "truth": "yogurt",
+      "predicted": "soda",
+      "confidence": 0.999387264251709,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/3aa773d64094791e.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Making_Yogurt_(407042450).jpg",
+      "title": "File:Making Yogurt (407042450).jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9773975014686584,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/38fed7f130421567.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jurghot1.jpg",
+      "title": "File:Jurghot1.jpg",
+      "truth": "yogurt",
+      "predicted": "chocolate",
+      "confidence": 0.9687668085098267,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/3e4d448103e6cfe7.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gammedeproduits.JPG",
+      "title": "File:Gammedeproduits.JPG",
+      "truth": "yogurt",
+      "predicted": "chocolate",
+      "confidence": 0.6458696722984314,
+      "correct": false,
+      "confident": false
+    },
+    {
+      "file": "test/yogurt/3e758cb5244fe0b9.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yogurt_2014-01-28_01-31.jpg",
+      "title": "File:Yogurt 2014-01-28 01-31.jpg",
+      "truth": "yogurt",
+      "predicted": "chips",
+      "confidence": 0.7960233092308044,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/49d161b22de8b2f0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jurghot2.jpg",
+      "title": "File:Jurghot2.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9758749008178711,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/6f38409b1fe86472.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_WCN_Wan_Chai_North_Central_Plaza_lobby_shop_Pacific_Coffee_April_2021_SS2_03.jpg",
+      "title": "File:HK WCN Wan Chai North Central Plaza lobby shop Pacific Coffee April 2021 SS2 03.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9406837224960327,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/7001cdd1bcd3b022.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%83%D1%81%D0%BB%D1%8F%D0%BD%D0%BA%D0%B02.jpg",
+      "title": "File:Гуслянка2.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9659002423286438,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/6bc9accefe43b916.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yoghurt_seller_02.jpg",
+      "title": "File:Yoghurt seller 02.jpg",
+      "truth": "yogurt",
+      "predicted": "chips",
+      "confidence": 0.8395354747772217,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/791e3e755a235dc3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Eating_yoghurt.jpg",
+      "title": "File:Eating yoghurt.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9988133907318115,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/8ced14d23daac2e2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Making_yogurt_in_a_water_bath_(407042017).jpg",
+      "title": "File:Making yogurt in a water bath (407042017).jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9912062287330627,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/86c99e427ec02fb1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%83%D1%81%D0%BB%D1%8F%D0%BD%D0%BA%D0%B0.jpg",
+      "title": "File:Гуслянка.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9969800114631653,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/911227c2bbdc6d6a.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Frozen_Yoghurt_vending_machines_in_Noosa_Heads,_Queensland.JPG",
+      "title": "File:Frozen Yoghurt vending machines in Noosa Heads, Queensland.JPG",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9890385866165161,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/955f7a63e74f1a1c.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yoghurt_seller_01.jpg",
+      "title": "File:Yoghurt seller 01.jpg",
+      "truth": "yogurt",
+      "predicted": "chips",
+      "confidence": 0.9997460246086121,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/a059d84d3bdc53df.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yogurt_drinks_in_baskets.jpg",
+      "title": "File:Yogurt drinks in baskets.jpg",
+      "truth": "yogurt",
+      "predicted": "soda",
+      "confidence": 0.9999791383743286,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/aa21c9e46a2bc135.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ape_Freesco_Bistro_(Profilo_2).jpg",
+      "title": "File:Ape Freesco Bistro (Profilo 2).jpg",
+      "truth": "yogurt",
+      "predicted": "chips",
+      "confidence": 0.9620301723480225,
+      "correct": false,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/ad9ee5f0520bb5f3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yogurt_(black_cherry)_-_Arlington,_MA.jpg",
+      "title": "File:Yogurt (black cherry) - Arlington, MA.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9997993111610413,
+      "correct": true,
+      "confident": true
+    },
+    {
+      "file": "test/yogurt/b31546eb5310be33.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yogurt_(homemade)_with_Vermont_maple_syrup_-_Massachusetts.jpg",
+      "title": "File:Yogurt (homemade) with Vermont maple syrup - Massachusetts.jpg",
+      "truth": "yogurt",
+      "predicted": "yogurt",
+      "confidence": 0.9999831914901733,
+      "correct": true,
+      "confident": true
+    }
+  ]
+}

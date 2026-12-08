@@ -1,0 +1,35 @@
+{
+  "fdcId": 173944,
+  "description": "Bananas, raw",
+  "dataType": "SR Legacy",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-08",
+  "api": "https://api.nal.usda.gov/fdc/v1/food/173944",
+  "nutrients": [
+    {
+      "name": "Energy",
+      "amount": 89.0,
+      "unit": "kcal"
+    },
+    {
+      "name": "Energy",
+      "amount": 371.0,
+      "unit": "kJ"
+    },
+    {
+      "name": "Total lipid (fat)",
+      "amount": 0.33,
+      "unit": "g"
+    },
+    {
+      "name": "Total Sugars",
+      "amount": 12.23,
+      "unit": "g"
+    },
+    {
+      "name": "Sodium, Na",
+      "amount": 1.0,
+      "unit": "mg"
+    }
+  ]
+}

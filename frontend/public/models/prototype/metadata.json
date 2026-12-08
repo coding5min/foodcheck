@@ -1,0 +1,26 @@
+{
+  "tfjsVersion": "4.22.0",
+  "packageName": "foodcheck-ml-prototype",
+  "packageVersion": "0.1.0",
+  "timeStamp": "2026-12-08T15:45:16.744Z",
+  "modelName": "foodcheck-prototype",
+  "labels": [
+    "chips",
+    "chocolate",
+    "soda",
+    "apple",
+    "banana",
+    "yogurt"
+  ],
+  "imageSize": 224,
+  "userMetadata": {
+    "foodcheckPrototype": true,
+    "format": "Teachable Machine image model (TensorFlow.js layers): model.json + weights.bin + metadata.json",
+    "base": "https://storage.googleapis.com/teachable-machine-models/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_0.35_224_no_top/model.json",
+    "trainedWith": "ml/train.mjs (not the Teachable Machine website)",
+    "trainingData": "Wikimedia Commons, see ml/data/manifest.json and ml/CREDITS.md",
+    "trainImages": 463,
+    "finalTrainAccuracy": 1,
+    "finalValidationAccuracy": 0.6619
+  }
+}

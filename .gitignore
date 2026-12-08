@@ -1,0 +1,16 @@
+# dependencies / builds
+node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# env
+.env
+deployment/.env
+
+# ML prototype: downloaded photos are re-creatable with `cd ml && npm run collect`
+ml/data/*
+!ml/data/manifest.json
+
+# local test output
+e2e/screenshots/

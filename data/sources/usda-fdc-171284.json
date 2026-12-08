@@ -1,0 +1,35 @@
+{
+  "fdcId": 171284,
+  "description": "Yogurt, plain, whole milk",
+  "dataType": "SR Legacy",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-08",
+  "api": "https://api.nal.usda.gov/fdc/v1/food/171284",
+  "nutrients": [
+    {
+      "name": "Energy",
+      "amount": 61.0,
+      "unit": "kcal"
+    },
+    {
+      "name": "Energy",
+      "amount": 257.0,
+      "unit": "kJ"
+    },
+    {
+      "name": "Total lipid (fat)",
+      "amount": 3.25,
+      "unit": "g"
+    },
+    {
+      "name": "Total Sugars",
+      "amount": 4.66,
+      "unit": "g"
+    },
+    {
+      "name": "Sodium, Na",
+      "amount": 46.0,
+      "unit": "mg"
+    }
+  ]
+}
